@@ -1,0 +1,1 @@
+echo "# school-erp" >> README.md
